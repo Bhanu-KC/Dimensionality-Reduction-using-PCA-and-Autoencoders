@@ -1,0 +1,10 @@
+Comparison Summary
+==================
+Best reconstruction: Basic Autoencoder (MSE=0.026888)
+Fastest training: Basic Autoencoder (3.65s)
+
+Detailed table:
+           method  reconstruction_mse  train_time_sec  latent_dim   params notes
+Basic Autoencoder            0.026888        3.651329        32.0 419120.0   NaN
+              VAE            0.043864        3.946897        16.0 415024.0   NaN
+           VQ-VAE            0.060261        3.804463        16.0 411936.0   NaN

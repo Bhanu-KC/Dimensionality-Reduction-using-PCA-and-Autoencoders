@@ -1,0 +1,4 @@
+dataset: MNIST
+train_shape: (12000, 1, 28, 28)
+test_shape: (2500, 1, 28, 28)
+num_classes: 10

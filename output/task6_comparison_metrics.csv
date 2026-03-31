@@ -1,0 +1,6 @@
+method,reconstruction_mse,train_time_sec,latent_dim,params,notes
+Dataset,,0.0,,,MNIST selected
+PCA,,0.0,2.0,,Explained variance sum=0.1760
+Basic Autoencoder,0.026888425616828762,3.6513286999979755,32.0,419120.0,
+VAE,0.04386413648955676,3.946896800000104,16.0,415024.0,
+VQ-VAE,0.06026065125757334,3.8044630000076722,16.0,411936.0,
