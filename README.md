@@ -27,3 +27,9 @@ All generated artifacts are saved in the `output` folder:
 - Autoencoder/VAE/VQ-VAE reconstructions
 - VAE generated samples
 - Comparison CSV, comparison plot, and text analysis
+
+## Team Members
+- Bhanu Prakash KC
+- Bibisha Adhikari
+- Bistrit Pandey
+- Rajjupriya Singh
